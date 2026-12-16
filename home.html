@@ -2,7 +2,7 @@
 <html>
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0"> -->
     <title>KS Smart Technologies</title>
     <link rel="stylesheet" href="stylesHome.css">
 </head>
@@ -18,12 +18,13 @@
             </a>
 
             <ul><li><a href="#home" class="nav-link">Home</a></li>
-            <li><a href="#about" class="nav-link">About Us</a></li>
+            <li><a href="#about-section" class="nav-link">About Us</a></li>
             <li><a href="products.html" class="nav-link">Our Products</a></li>
             <li><a href="projects.html" class="nav-link">Our projects</a></li>
             <li><a href="casestudy.html" class="nav-link">Case Study</a></li>
             <li><a href="investors.html" class="nav-link">Investors</a></li>
             <li><a href="contact.html" class="nav-link">Contact Us</a></li></ul>
+            <div class="menu-icon"><span class="material-symbols-outlined">menu</span></div>
         </div>
         </nav>
     
@@ -32,25 +33,27 @@
         <h1>Building a Smarter Tomorrow</h1>
         <p>We build scalable, AI-driven technologies that solve real-world challenges, delivering proven innovation with measurable impact and global potential.</p>
     
-            <div class="buttons">
+        <div class="buttons">
 
-                <a href="investors.html" class="btn btn-primary">
+            <button class="btn btn-primary" onclick="window.location.href='investors.html'">
                 Invest in the Future →
-                </a>
+            </button>
 
-                <a href="products.html" class="btn btn-secondary">
+            <button class="btn btn-secondary" onclick="window.location.href='products.html'">
                 Explore Our Product
-                </a>
-            </div>
+            </button>
+
+        </div>  
         </div>
+        
 
 
     </div>
 </section>
 
-<section class="about-section">
+<section id="about-section">
 
-    <div id="about">
+    <div class="about">
 
         <div class="card1">
             <img src="img1.png" alt="KS Smart" class="card-image">
@@ -98,9 +101,89 @@
 
 </section>
 
-<section class="keyvalues">
+<section class="keyvalues-section">
     <div class="keyvalues">
-        
+        <div class="key-val-title">
+            <h1>Our Key Values</h1>
+        </div>
+        <div class="key-val-subtitle">
+            <p>Principles that drive our innovation and success</p>
+        </div>
+        <div class="key-val-box">
+            <div class="val-box">
+                <img src="Brain circuits.png" alt="Innovation" class="key-val-img">
+                <div class="box-head"><h3>INNOVATION FIRST</h3></div>
+                <div class="box-cont"><P>Constantly pushing boundaries 
+                    with AI/ML and VR technology to 
+                    deliver next-generation solutions.</P></div>
+            </div>
+            <div class="val-box">
+                <img src="goal.png" alt="Goal" class="key-val-img">
+                <div class="box-head"><h3>IMPACT-DRIVEN</h3></div>
+                <div class="box-cont"><P>Solutions that deliver measurable 
+                    results, from cost savings to 
+                    enhanced security and efficiency.</P></div>
+            </div>
+            <div class="val-box">
+                <img src="sustainability.png" alt="Sustainability" class="key-val-img">
+                <div class="box-head"><h3>SUSTAINABILITY FOCUS</h3></div>
+                <div class="box-cont"><P>IoT designs that promote efficient 
+                    resource use in utilities and 
+                    beyond for a greener future.</P></div>
+            </div>
+            <div class="val-box">
+                <img src="handshake.png" alt="Investor" class="key-val-img">
+                <div class="box-head"><h3>INVESTORALIGNMENT</h3></div>
+                <div class="box-cont"><P>Transparent growth strategies for 
+                    long-term value creation and 
+                    mutual success.</P></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="FY-section">
+    <div class="FY">
+        <div class="FY-head">
+            <div class="FY-title"><h1>FY 2025-26</h1></div>
+            <div class="FY-subtitle"><p>Key highlights from our latest Annual Report — the numbers behind a decade of execution.</p></div>
+        </div>
+        <div class="FY-finbox">
+            
+            <div class="fin-box">
+                <div class="fbox-head"><h3>₹1,311.92 cr</h3></div>
+                <div class="fbox-cont"><p>Revenue from Operations</p></div>
+            </div>
+            <div class="fin-box">
+                <div class="fbox-head"><h3>₹74.33 cr</h3></div>
+                <div class="fbox-cont"><p>Profit after tax</p></div>
+            </div>
+            <div class="fin-box">
+                <div class="fbox-head"><h3>12+</h3></div>
+                <div class="fbox-cont"><p>High-value projects>₹10 cr</p></div>
+            </div>
+            <div class="fin-box">
+                <div class="fbox-head"><h3>₹12.96 cr</h3></div>
+                <div class="fbox-cont"><p>Other income</p></div>
+            </div>
+            <div class="fin-box">
+                <div class="fbox-head"><h3>₹9.17</h3></div>
+                <div class="fbox-cont"><p>Earning per equity share</p></div>
+            </div>
+            <div class="fin-box">
+                <div class="fbox-head"><h3>50,000+</h3></div>
+                <div class="fbox-cont"><p>Devices managed</p></div>
+            </div>
+            <div class="fin-box">
+                <div class="fbox-head"><h3>₹101.33 cr</h3></div>
+                <div class="fbox-cont"><p>Profit before tax</p></div>
+            </div>
+            <div class="fin-box">
+                <div class="fbox-head"><h3>₹921.90 lakh</h3></div>
+                <div class="fbox-cont"><p>Net cash flow from operations</p></div>
+            </div>
+        </div>
+    
     </div>
 </section>
 

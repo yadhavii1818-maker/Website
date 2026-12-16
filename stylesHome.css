@@ -1,0 +1,204 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+
+body {
+        font-family: 'Outfit', sans-serif;
+        background-color: black;
+        color: white;
+    }
+
+#home {
+    background-image: url("images.png");
+    width: 100%;
+    min-height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.navigation{
+    width:100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+    .navbar {
+        max-width:1480px;
+        margin: 0 auto ;
+        padding: 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: #191020;
+        border-bottom-left-radius: 30px;
+        border-bottom-right-radius: 30px;
+    }
+
+    .nav-link {
+        width:100px;
+        height:44px;
+        text-align: center;
+        padding:10px 18px;
+        border: 1px transparent;
+        border-radius: 20px;
+        color: white;
+        background-color: transparent;
+        font-size: 16px;
+        cursor: pointer;
+        text-decoration: none;
+    }
+    .nav-link:hover,.nav-link.active {
+        background-color: #F6EBFF;
+        border: 1px #EEDDFF;
+        border-radius: 12px;
+        color: #191020;
+    }
+    ul {
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        background-color: transparent;
+        display:flex;
+        gap: 20px;
+        text-wrap: nowrap;
+    }
+
+
+.container {
+    width: 100%;
+    max-width: 1100px;
+    padding: 0 20px;
+    text-align: center;
+}
+
+    .container p {
+        max-width: 800px;
+        width: 100%;
+        font-family: 'Instrument Sans', sans-serif;
+        line-height: 1.6;
+        text-align: center;
+        color: #e5e5e5;
+        margin: 0 auto;
+    }
+
+    .container h1 {
+        font-family: 'Abhaya Libre ExtraBold', serif;
+        font-size: 60px;
+        line-height: 120%;
+        text-align: center;
+        color: white;
+        margin-bottom: 25px;
+    }
+
+
+.buttons {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+    .btn {
+            text-decoration: none;
+            padding: 20px 30px;
+            margin-top: 40px;;
+            border-radius: 40px;
+            font-size: 18px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+    .btn-primary {
+            background: #39116c;
+            color: white;
+        }
+
+    .btn-secondary {
+        background: white;
+        color: #291044;
+        }
+
+    .btn:hover {
+        transform: translateY(-4px);
+           opacity: 0.9;
+     }
+
+
+     
+
+.about-section {
+    min-height: 100vh;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    padding: 60px;
+    box-sizing: border-box;
+}
+
+#about {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    gap: 40px;
+}
+
+.card1 {
+    width: 40%;
+    
+}
+
+.card-image {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.about-content {
+    flex: 1;
+}
+
+.transform {
+    color: rgb(29, 2, 49);
+    font-family: 'Courier New', Courier, monospace;
+    margin-bottom: 20px;
+}
+
+.content1 {
+    color: #191020;
+}
+
+.content1 h1 {
+    font-size: 40px;
+    font-weight: 500;
+}
+
+.content1 p {
+    padding-top: 20px;
+    line-height: 180%;
+    font-size: 16px;
+}
+.three-box{
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap:20px;
+    margin-top: 20px;
+    
+
+}
+.box{
+    height: auto;
+    border:0.9px solid rgb(231, 214, 231);
+    color:#191020;
+    
+    padding: 25px;
+    border-radius:10px;
+    text-align:center;
+}
